@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="mr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>प्रेरणा व रोहित – शुभविवाह निमंत्रण</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Tiro+Devanagari+Marathi&display=swap" rel="stylesheet">
+<link href="style.css" rel="stylesheet"></head>
+<body class="lock">
+<svg id="garland" viewBox="0 0 400 64" preserveAspectRatio="none" aria-hidden="true"><defs><radialGradient id="mg"><stop offset="0" stop-color="#ffc83d"/><stop offset="1" stop-color="#e8870e"/></radialGradient></defs><path d="M0 14Q50 40 100 14T200 14T300 14T400 14" fill="none" stroke="#4d7a2a" stroke-width="3"/><g id="mgs"></g></svg>
+<svg class="fl a" viewBox="0 0 120 120" aria-hidden="true"><use href="#pf"/></svg><svg class="fl b" viewBox="0 0 120 120" aria-hidden="true"><use href="#pf"/></svg><svg class="fl c" viewBox="0 0 120 120" aria-hidden="true"><use href="#pf"/></svg><svg class="fl d" viewBox="0 0 120 120" aria-hidden="true"><use href="#pf"/></svg>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="pf"><g transform="translate(40 40)"><g fill="#f4b6bd" stroke="#e8949f" stroke-width="1"><ellipse cx="0" cy="-26" rx="13" ry="22"/><ellipse cx="0" cy="-26" rx="13" ry="22" transform="rotate(60)"/><ellipse cx="0" cy="-26" rx="13" ry="22" transform="rotate(120)"/><ellipse cx="0" cy="-26" rx="13" ry="22" transform="rotate(180)"/><ellipse cx="0" cy="-26" rx="13" ry="22" transform="rotate(240)"/><ellipse cx="0" cy="-26" rx="13" ry="22" transform="rotate(300)"/></g><circle r="9" fill="#c9a24b"/><circle r="4" fill="#fff3c4"/></g><g transform="translate(88 78) scale(.55)"><g fill="#fff" stroke="#e8c1c5" stroke-width="1.5"><ellipse cx="0" cy="-24" rx="12" ry="20"/><ellipse cx="0" cy="-24" rx="12" ry="20" transform="rotate(72)"/><ellipse cx="0" cy="-24" rx="12" ry="20" transform="rotate(144)"/><ellipse cx="0" cy="-24" rx="12" ry="20" transform="rotate(216)"/><ellipse cx="0" cy="-24" rx="12" ry="20" transform="rotate(288)"/></g><circle r="8" fill="#c9a24b"/></g></g></defs></svg>
+<canvas id="petals"></canvas>
+
+
+<!-- ========== COVER / पुस्तकाचे मुखपृष्ठ ========== -->
+<div id="cover"><button id="book" aria-label="निमंत्रण उघडा"><div class="pages"></div><div class="cvr"><div class="front">
+<img class="bud" src="ganpati.jpg" alt="श्री गणेश">
+<div class="t">श्री गणेशाय नमः</div></div><div class="back"></div></div></button><div id="hint">निमंत्रण पत्रिका उघडण्यासाठी स्पर्श करा</div></div>
+
+<main>
+
+<!-- ========== नावे व कुटुंब (bride, groom, family) ========== -->
+<section id="s2"><div class="invite rv"><div class="nb">॥सस्नेह निमंत्रण॥<br><span style="font-size:1.1rem">॥ श्री गणेशाय नमः ॥<br>॥ श्री संत सेना महाराज प्रसन्न ॥</span></div>
+<p>स.न.वि.वि.<br>आमच्या येथे कुलस्वामिनी माता कृपेने...</p><p class="req"></p></div>
+<div class="arch rv">
+<h1 class="nm"><small style="font-size:.5em">चि.सौ.कां.</small> प्रेरणा</h1><div class="par"><br>सौ. अनिता व श्री. संजय केशवराव सोनवणे, निफाड<br>यांची ज्येष्ठ कन्या</div>
+<div class="par">कै. केशवराव निवृत्ती सोनवणे, निफाड व<br>सौ. नंदा व श्री. अरुण एकनाथ वाघ, अंदरसुल (येवला)<br>यांची नात</div>
+<div class="rule" style="margin:20px auto 4px"></div><div class="amp"><svg viewBox="0 0 100 100" width="58" height="58" role="img" aria-label="स्वस्तिक"><path d="M50 14V86M14 50H86M50 14H80M86 50V80M50 86H20M14 50V20" fill="none" stroke="#b3122b" stroke-width="8" stroke-linecap="round"/><g fill="#b3122b"><circle cx="31" cy="31" r="5"/><circle cx="69" cy="31" r="5"/><circle cx="31" cy="69" r="5"/><circle cx="69" cy="69" r="5"/></g></svg></div>
+<h1 class="nm"><small style="font-size:.5em">चि.</small> रोहित</h1><div class="par"><br>सौ. यमुना व श्री. हरिश्चंद्र जनार्दन डाके, नाशिक<br>यांचे चिरंजीव</div>
+<div class="par">कै. जनार्दन भाऊराव डाके, आमगांव, ता. वाडा, जि. पालघर व<br>श्री. वसंत यशवंत शिंदे, भरविर, ता. ईगतपूरी, जि. नाशिक<br>यांचे नातू</div>
+<div class="par">श्री. कैलास व श्री. विलास वसंत शिंदे, नाशिक<br>यांचे भाचे</div>
+<h2 class="req" style="font-style:normal;font-size:1.7rem">यांचा शुभविवाह सोहळा...</h2></div></section>
+
+
+<!-- ========== शुभ मुहूर्त (date, time, hall) ========== -->
+<section id="s3"><h2>शुभ मुहूर्त</h2><div class="rule"></div><div id="scrollwrap"><div class="rod"></div>
+<div id="paper"><div><p>शुभविवाह</p><h3><small>चि.सौ.कां.</small> प्रेरणा<br>व<br><small>चि.</small> रोहित</h3><div class="rule"></div><div class="big">२७ जानेवारी २०२७<br>बुधवार</div><p>दुपारी १२.३८ वा.</p><p>मिती पौष कृ. ६, शके १९४८ या शुभ अभिजित मुहूर्तावर</p></div></div>
+<div class="rod" id="rod2" style="display:none"></div>
+<div id="tw" role="slider" aria-label="तारीख पाहण्यासाठी खाली ओढा" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><div class="cord"></div><div class="tas"></div></div></div>
+<p class="sub" id="pull">तारीख पाहण्यासाठी खाली ओढा</p>
+<p class="note" style="max-width:360px">या शुभमंगल प्रसंगी आपण सहकुटुंब सहपरिवार उपस्थित राहून वधू-वरांना शुभाशिर्वाद द्यावेत हे आग्रहाचे निमंत्रण...!</p></section>
+
+
+<!-- ========== COUNTDOWN (also change the date in script.js) ========== -->
+<section id="s4" class="dark"><h2>शुभ मुहूर्ताची प्रतीक्षा</h2><div class="rule"></div>
+<div class="cd"><div><b id="d">0</b><span>दिवस</span></div><div><b id="h">0</b><span>तास</span></div><div><b id="m">0</b><span>मिनिटे</span></div><div><b id="s">0</b><span>सेकंद</span></div></div>
+<div class="dt">२७ / ०१ / २०२७</div></section>
+
+
+<!-- ========== हळद व विवाह cards ========== -->
+<section id="s5"><h2>विवाह सोहळा कार्यक्रम </h2><div class="rule"></div>
+<div class="car" id="c1">
+<div class="card"><svg viewBox="0 0 84 84" fill="none" stroke="#6b0f1f" stroke-width="2"><path d="M14 40h56c0 16-12 28-28 28S14 56 14 40z" fill="#f2b705" fill-opacity=".55"/><ellipse cx="42" cy="40" rx="28" ry="6" fill="#f7d44c"/><circle cx="30" cy="22" r="5" fill="#e8870e" stroke="none"/><circle cx="46" cy="16" r="6" fill="#ffc83d" stroke="none"/><circle cx="58" cy="26" r="4" fill="#e8870e" stroke="none"/></svg><h3>हळद समारंभ</h3><div class="d">मंगळवार, २६ जानेवारी</div><p>सायं. ६.३० वा.<br>यशोरंग बँक्वेट हॉल</p></div>
+<div class="card"><svg viewBox="0 0 84 84" fill="none" stroke="#6b0f1f" stroke-width="2"><circle cx="32" cy="48" r="19" stroke="#c9a24b" stroke-width="5"/><circle cx="52" cy="48" r="19" stroke="#6b0f1f" stroke-width="3"/><path d="M42 8l6 9-6 9-6-9z" fill="#c9a24b"/></svg><h3>शुभविवाह</h3><div class="d">बुधवार, २७ जानेवारी</div><p>दुपारी १२.३८ वा.<br>यशोरंग बँक्वेट हॉल</p></div>
+</div><div class="dots" data-for="c1"></div></section>
+
+
+<!-- ========== निमंत्रक व मोबाईल नंबर (number appears twice: link and text) ========== -->
+<section id="s6" class="dark"><h2>आग्रहाचे निमंत्रण</h2><div class="rule"></div>
+<p style="font-size:1.5rem">“आमच्या अक्का/ दिदीच्या लग्नाला<br>यायचं हं....”</p><p style="margin-top:14px">कु. विहान, क्षिप्रा, विराज, ईश्वरी, अदिनाथ</p>
+<div class="rule" style="margin-top:36px"></div><h2>निमंत्रक</h2>
+<p>गं.भा. लिलाबाई केशवराव सोनवणे<br>सौ. अनिता व श्री. संजय केशवराव सोनवणे<br>सौ. भारती व श्री. शशिकांत केशवराव सोनवणे<br>चि. श्लोक शशिकांत सोनवणे<br>कु. ईश्वरी संजय सोनवणे</p>
+<p style="margin-top:14px;font-weight:700">समस्त सोनवणे परिवार, निफाड</p>
+<a class="btn" style="background:var(--blush2);color:var(--mar)" href="tel:+919850700652">मोबा. ९८५०७००६५२</a></section>
+
+
+<!-- ========== विवाहस्थळ, पत्ता, map link व टीप ========== -->
+<section id="s7"><h2>विवाहस्थळ</h2><div class="rule"></div>
+<div class="map"><svg viewBox="0 0 380 190" aria-hidden="true"><rect width="380" height="190" fill="#f6e9d2"/><path d="M-10 150C80 120 140 160 230 110S340 60 400 80" stroke="#fff" stroke-width="16" fill="none"/><path d="M60-10C80 60 130 90 120 200" stroke="#fff" stroke-width="10" fill="none"/><path d="M250-10C240 50 290 100 280 200" stroke="#fff" stroke-width="8" fill="none"/><path d="M-10 60C60 50 120 40 200 52" stroke="#fff" stroke-width="6" fill="none"/><rect x="150" y="130" width="60" height="40" rx="6" fill="#d9e6c3"/><rect x="290" y="20" width="60" height="44" rx="6" fill="#d9e6c3"/><rect x="20" y="90" width="50" height="40" rx="6" fill="#efd7d0"/><g transform="translate(205 78)"><path d="M0 0c-16-22-26-30-26-44a26 26 0 0152 0c0 14-10 22-26 44z" transform="translate(0 44)" fill="#6b0f1f" stroke="#c9a24b" stroke-width="2"/><circle cy="2" r="9" fill="#f0d98c"/></g></svg>
+<div class="in"><h3 style="color:var(--mar);font-size:1.5rem">यशोरंग बँक्वेट हॉल</h3><p style="font-size:1rem">निफाड-नाशिक हायवे, जळगांव फाटा, निफाड, ता. निफाड, जि. नाशिक</p>
+<a class="btn" target="_blank" rel="noopener" href="https://maps.app.goo.gl/YrJcESCMTfK4qhKQ7">रस्ता पहा</a></div></div>
+<p class="end">* टीप * कपड्यांचे व भांड्यांचे आहेर स्विकारले जाणार नाहीत.</p></section>
+<!-- ========== वधू-वर फोटो व घोषवाक्य ========== -->
+<section id="s8"><h2>रेशीमगाठी</h2><div class="rule"></div>
+<p class="sub" style="margin:-8px 0 16px">“स्वर्गात जुळती गाठी, पृथ्वीवर होई भेटी”</p>
+<div class="car" id="c2" style="align-items:center">
+<div class="ph"><img src="photo1.jpg" alt="प्रेरणा व रोहित" style="aspect-ratio:1000/745"><b>जुळले मन, जुळली नाती</b><small>दोन जीवांचे मिलन, दोन कुटुंबांचा आनंद</small></div>
+<div class="ph"><img src="photo2.jpg" alt="प्रेरणा व रोहित" style="aspect-ratio:867/1300"><b>साथ तुझी माझी</b><small>सुख-दुःखात सदैव सोबती</small></div>
+<div class="ph"><img src="photo3.jpg" alt="प्रेरणा व रोहित" style="aspect-ratio:667/1174"><b>सात पावले, सात वचने</b><small>सुरू होई सहजीवनाचा नवा प्रवास</small></div>
+<div class="ph"><img src="photo4.jpg" alt="प्रेरणा व रोहित" style="aspect-ratio:1000/1200"><b>नांदा सौख्यभरे</b><small>आपल्या आशीर्वादाने फुलो आमचा संसार</small></div>
+</div><div class="dots" data-for="c2"></div><div class="nb" style="margin-top:14px;font-size:1.2rem">॥ धन्यवाद ॥</div></section>
+</main>
+
+<button id="mus" class="paused" aria-label="संगीत चालू / बंद"><svg class="pa" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg><svg class="pl" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4l13 8-13 8z"/></svg></button>
+<audio id="au" loop preload="auto" src="music.mp3"></audio>
+
+<script src="script.js"></script></body></html>
